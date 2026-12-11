@@ -1,0 +1,22 @@
+; Same shape as box.txt, recoloured.
+k = #1c3a16
+W = #8fd16a
+w = #5c9e44
+n = #3e7330
+
+................
+.kkkkkkkkkkkkkk.
+.kWWWWWWWWWWWWk.
+.kWWWWWWWWWWWWk.
+.kWWkkkkkkkkWWk.
+.kWWkWWwwwwkWWk.
+.kWWkwWWwwwkWWk.
+.kWWkwwWWwwkWWk.
+.kWWkwwwWWwkWWk.
+.kWWkwwwwWWkWWk.
+.kWWkwwwwwWkWWk.
+.kWWkkkkkkkkWWk.
+.kWWWWWWWWWWWWk.
+.knnnnnnnnnnnnk.
+.kkkkkkkkkkkkkk.
+................

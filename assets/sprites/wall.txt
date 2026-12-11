@@ -1,0 +1,21 @@
+m = #3b3531
+l = #b0644a
+b = #8f4f3a
+d = #6e3a2b
+
+mmmmmmmmmmmmmmmm
+mlllllllmlllllll
+mbbbbbbbmbbbbbbb
+mdddddddmddddddd
+mmmmmmmmmmmmmmmm
+llllmlllllllmlll
+bbbbmbbbbbbbmbbb
+ddddmdddddddmddd
+mmmmmmmmmmmmmmmm
+mlllllllmlllllll
+mbbbbbbbmbbbbbbb
+mdddddddmddddddd
+mmmmmmmmmmmmmmmm
+llllmlllllllmlll
+bbbbmbbbbbbbmbbb
+ddddmdddddddmddd

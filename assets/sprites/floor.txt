@@ -1,0 +1,21 @@
+; 16x16. `.` is transparent, other chars map to the palette below.
+f = #2a2a33
+g = #31313b
+h = #222229
+
+hhhhhhhhhhhhhhhh
+hfffffffffffffff
+hffgffffffffffff
+hfffffffffffgfff
+hfffffffffffffff
+hffffffgffffffff
+hfffffffffffffff
+hfffffffffffffff
+hfffgfffffffffff
+hfffffffffffgfff
+hfffffffffffffff
+hffffffffgffffff
+hfffffffffffffff
+hffgffffffffffff
+hffffffffffffgff
+hfffffffffffffff

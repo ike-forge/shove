@@ -1,0 +1,21 @@
+k = #3a2413
+W = #c48a4a
+w = #9a6634
+n = #7a4d24
+
+................
+.kkkkkkkkkkkkkk.
+.kWWWWWWWWWWWWk.
+.kWWWWWWWWWWWWk.
+.kWWkkkkkkkkWWk.
+.kWWkWWwwwwkWWk.
+.kWWkwWWwwwkWWk.
+.kWWkwwWWwwkWWk.
+.kWWkwwwWWwkWWk.
+.kWWkwwwwWWkWWk.
+.kWWkwwwwwWkWWk.
+.kWWkkkkkkkkWWk.
+.kWWWWWWWWWWWWk.
+.knnnnnnnnnnnnk.
+.kkkkkkkkkkkkkk.
+................
